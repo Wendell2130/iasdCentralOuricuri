@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed": "#ffe088",
+                    "on-primary-fixed-variant": "#1f477b",
+                    "primary-fixed": "#d5e3ff",
+                    "tertiary": "#735c00",
+                    "on-primary-fixed": "#001b3c",
+                    "surface-container": "#edeeef",
+                    "background": "#f8f9fa",
+                    "surface-tint": "#3a5f94",
+                    "on-surface": "#191c1d",
+                    "secondary-fixed": "#e2e2e2",
+                    "primary": "#001e40",
+                    "error-container": "#ffdad6",
+                    "surface-container-high": "#e7e8e9",
+                    "tertiary-container": "#cca830",
+                    "on-tertiary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "on-background": "#191c1d",
+                    "on-primary-container": "#799dd6",
+                    "on-error-container": "#93000a",
+                    "on-secondary-container": "#616363",
+                    "inverse-surface": "#2e3132",
+                    "on-secondary": "#ffffff",
+                    "surface-container-highest": "#e1e3e4",
+                    "secondary-container": "#dfe0e0",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-fixed": "#241a00",
+                    "on-secondary-fixed": "#1a1c1c",
+                    "on-primary": "#ffffff",
+                    "surface-container-low": "#f3f4f5",
+                    "inverse-on-surface": "#f0f1f2",
+                    "secondary": "#5d5f5f",
+                    "on-surface-variant": "#43474f",
+                    "tertiary-fixed-dim": "#e9c349",
+                    "primary-fixed-dim": "#a7c8ff",
+                    "surface-variant": "#e1e3e4",
+                    "inverse-primary": "#a7c8ff",
+                    "surface-bright": "#f8f9fa",
+                    "on-tertiary-fixed-variant": "#574500",
+                    "outline": "#737780",
+                    "surface-dim": "#d9dadb",
+                    "on-tertiary-container": "#4f3e00",
+                    "primary-container": "#003366",
+                    "on-secondary-fixed-variant": "#454747",
+                    "surface": "#f8f9fa",
+                    "outline-variant": "#c3c6d1",
+                    "error": "#ba1a1a",
+                    "secondary-fixed-dim": "#c6c6c7"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .sanctuary-gradient {
+            background: linear-gradient(135deg, #001e40 0%, #003366 100%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-tertiary-fixed selection:text-on-tertiary-fixed">
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-xl shadow-blue-900/5 transition-all duration-300 ease-in-out h-20 flex items-center">
+<div class="max-w-screen-2xl mx-auto flex justify-between items-center px-8 w-full">
+<div class="text-xl font-bold tracking-tighter text-blue-900 dark:text-white font-['Noto_Serif']">
+                Igreja Adventista Central de Ouricuri
+            </div>
+<div class="hidden md:flex items-center space-x-8 font-['Noto_Serif'] font-semibold tracking-tight">
+<a class="text-blue-900 dark:text-blue-300 border-b-2 border-amber-400 pb-1" href="#">Início</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-800 transition-colors" href="#">Ministérios</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-800 transition-colors" href="#">Blog</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-800 transition-colors" href="#">Sobre</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-800 transition-colors" href="#">Contato</a>
+</div>
+<div class="flex items-center space-x-4">
+<button class="hidden lg:block text-slate-600 dark:text-slate-400 font-medium px-4 py-2 hover:bg-slate-50 dark:hover:bg-slate-800/50 rounded-xl transition-all">Contribuir</button>
+<button class="bg-tertiary-fixed text-on-tertiary-fixed font-bold px-6 py-2.5 rounded-xl shadow-lg shadow-tertiary/10 hover:scale-[1.02] transition-transform">Pedir Oração</button>
+</div>
+</div>
+</nav>
+<main>
+<section class="relative min-h-[921px] flex items-center pt-20 overflow-hidden">
+<div class="absolute inset-0 z-0 sanctuary-gradient">
+<img class="w-full h-full object-cover mix-blend-overlay opacity-40" data-alt="Interior of a modern elegant church sanctuary with soft atmospheric lighting, wood accents, and a sense of peaceful morning light filtering in" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqit2xXkw1Ef57A0IUFDhzoYeYRVyQ1h1tQK2DGU8R33D43-SZL7kSnWhdeNzLw-y2UA9Etcpk59F08esLjk4tvS0tGKnd5Df09YRkh05dTbVZ81z2Tn7aSO4eMubLiPZ512FVUqpbhHznpfykqtmSewExM9AssaE7NLoFmZC62F5arD6FqcoBVqVwRgFQ8myJzNOJVv37QHjn7-DAFENxW_h__XD6mXoBI5my7FzpYqUQOzWTlgG1bNXfN3IYEVkCdGgNLzXxvqqh"/>
+</div>
+<div class="relative z-10 max-w-screen-2xl mx-auto px-8 w-full grid grid-cols-1 lg:grid-cols-2 gap-12">
+<div class="space-y-8 animate-fade-in">
+<span class="inline-block px-4 py-1.5 bg-tertiary/20 text-tertiary-fixed rounded-full text-xs font-bold tracking-[0.2em] uppercase">Comunidade Cristã</span>
+<h1 class="font-headline text-5xl md:text-7xl text-white leading-[1.1] font-bold -tracking-tight">
+                        Bem-vindo à Igreja Adventista Central de Ouricuri
+                    </h1>
+<p class="text-xl md:text-2xl text-blue-100/80 font-light max-w-xl">
+                        Uma comunidade de fé, esperança e amor dedicada ao serviço de Deus e do próximo.
+                    </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="bg-white text-primary px-8 py-4 rounded-xl font-bold flex items-center gap-3 hover:bg-blue-50 transition-colors">
+                            Conheça Nossos Cultos
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="border border-white/30 text-white backdrop-blur-md px-8 py-4 rounded-xl font-bold hover:bg-white/10 transition-colors">
+                            Nossa História
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-surface">
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div class="space-y-2">
+<span class="text-tertiary font-label text-sm font-bold tracking-[0.2em] uppercase">Fique por dentro</span>
+<h2 class="font-headline text-4xl text-primary font-bold">Mural de Avisos</h2>
+</div>
+<a class="text-primary font-bold border-b-2 border-tertiary pb-1 hover:text-tertiary transition-colors" href="#">Ver todos os avisos</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="bg-surface-container-low p-8 rounded-xl space-y-6 hover:shadow-xl hover:shadow-primary/5 transition-all">
+<div class="w-12 h-12 bg-primary/5 rounded-full flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="event">event</span>
+</div>
+<div>
+<h3 class="font-headline text-xl font-bold text-primary mb-2">Culto de Adoração</h3>
+<p class="text-on-surface-variant leading-relaxed">
+                                Junte-se a nós todos os Sábados às 09:00 para um momento especial de louvor e comunhão.
+                            </p>
+</div>
+<div class="pt-4 border-t border-outline-variant/20 flex justify-between items-center">
+<span class="text-sm font-bold text-tertiary">Sábados, 09h00</span>
+<span class="material-symbols-outlined text-outline">more_horiz</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-xl space-y-6 hover:shadow-xl hover:shadow-primary/5 transition-all">
+<div class="w-12 h-12 bg-primary/5 rounded-full flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="campaign">campaign</span>
+</div>
+<div>
+<h3 class="font-headline text-xl font-bold text-primary mb-2">Projeto Reencontro</h3>
+<p class="text-on-surface-variant leading-relaxed">
+                                Uma programação especial dedicada aos amigos que desejam retornar à nossa comunidade de fé.
+                            </p>
+</div>
+<div class="pt-4 border-t border-outline-variant/20 flex justify-between items-center">
+<span class="text-sm font-bold text-tertiary">Próximo Domingo</span>
+<span class="material-symbols-outlined text-outline">more_horiz</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-xl space-y-6 hover:shadow-xl hover:shadow-primary/5 transition-all">
+<div class="w-12 h-12 bg-primary/5 rounded-full flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="volunteer_activism">volunteer_activism</span>
+</div>
+<div>
+<h3 class="font-headline text-xl font-bold text-primary mb-2">Mutirão Solidário</h3>
+<p class="text-on-surface-variant leading-relaxed">
+                                Arrecadação de alimentos e agasalhos para as famílias assistidas pela ADRA local.
+                            </p>
+</div>
+<div class="pt-4 border-t border-outline-variant/20 flex justify-between items-center">
+<span class="text-sm font-bold text-tertiary">Urgente</span>
+<span class="material-symbols-outlined text-outline">more_horiz</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-16">
+<div class="lg:col-span-8 space-y-4">
+<span class="text-tertiary font-label text-sm font-bold tracking-[0.2em] uppercase">Inspiração Diária</span>
+<h2 class="font-headline text-4xl md:text-5xl text-primary font-bold">Últimas do Blog</h2>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<div class="md:col-span-7 group">
+<div class="relative aspect-[16/9] overflow-hidden rounded-xl mb-6">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Sunlight streaming through forest trees creating a serene and spiritual atmosphere for meditation and prayer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAT_1bMAbIRiDRfz2y00e6773fgLak0tqPya2QSuckAiBnPLnZgaU6Uz0O8OT7DmqN6u99b_X-rtFpmi8Vx999EWxAe4nx1gbVw4H4yP4IdzDAxbRSaDoG0_hjXs1jPlza8ycT8zlmV98i0eoLunOK4GVM8uCVjO0Y-j2IGV9Vz-Eq1-jOJHdS0r9JEjWplT7IMaTmJm3zaFRHZ3wICU3vH7QZm8O2PjUd0qqlLM04YnmBw4Tk4SiGvfPqAUMtD8qPkqUR2or0N1ClV"/>
+<div class="absolute top-4 left-4 bg-primary text-white text-xs font-bold px-3 py-1 rounded">DESTAQUE</div>
+</div>
+<div class="space-y-4">
+<div class="flex items-center gap-4 text-sm text-outline">
+<span>24 de Outubro, 2024</span>
+<span class="w-1 h-1 bg-outline-variant rounded-full"></span>
+<span>Pr. Ricardo Silva</span>
+</div>
+<h3 class="font-headline text-3xl font-bold text-primary group-hover:text-tertiary transition-colors">O Poder da Oração Intercessora</h3>
+<p class="text-on-surface-variant text-lg leading-relaxed">
+                                Descubra como a intercessão pode transformar vidas e fortalecer nossa caminhada espiritual como comunidade cristã unida em um só propósito...
+                            </p>
+</div>
+</div>
+<div class="md:col-span-5 flex flex-col gap-8">
+<div class="flex gap-6 group cursor-pointer">
+<div class="w-32 h-32 flex-shrink-0 overflow-hidden rounded-lg">
+<img class="w-full h-full object-cover transition-transform group-hover:scale-110" data-alt="Group of diverse people sitting in a circle sharing and talking in a warm friendly environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCDRy-GVstEeAdr0hGP2ITcp79H02j1KV_nljHhGddQzjaRs4Zk26zOuJqok5GGA0taxlvsbUXeh_Qb5xlljWR8EtP4MBXXSCDnYhj-GrOaQyHVAiXN0ldrezEUqrugIetBrZkzUFgQr-mIn6nkEL2w7k4Tz-QfV5JpAa7MJ6iegaYa3pnhjNGl3EDE5Py52j8FUeEV5cj24iMozuBTeiN2cwmWJBRaUVCC4c0jP3qIdse4AHWBBk9Pq55do96QUFk0-EaT9LAbsPr"/>
+</div>
+<div class="space-y-2">
+<span class="text-xs font-bold text-tertiary tracking-wider">VIDA EM COMUNIDADE</span>
+<h4 class="font-headline text-lg font-bold text-primary leading-snug group-hover:text-tertiary">Pequenos Grupos: O Coração da Igreja</h4>
+<p class="text-sm text-on-surface-variant line-clamp-2">A importância de pertencer a uma rede de apoio e crescimento espiritual mútuo.</p>
+</div>
+</div>
+<div class="flex gap-6 group cursor-pointer">
+<div class="w-32 h-32 flex-shrink-0 overflow-hidden rounded-lg">
+<img class="w-full h-full object-cover transition-transform group-hover:scale-110" data-alt="Children playing and learning together in a bright colorful classroom setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDye7FNxATWUAtdbNxb7q4TcJofSv9ulO-tkIOAE3rOujDjvjnu_y7Fp_g1uHIIQqdhkJ3ddbayseXNxKniP45_viJ-LCos6xcSQHgdq0HTpzOqHQ5ViKTlb940T9ObrT_auAJeeErGn-YOk01Ar_gSWWiQ-3OQ9rVHeqLHk8RxLLFsuooLuoN7CtncnymOllV0vLMf3pG9mCmF4UDsfDRi6PqY73L-8MLXaGjgKRYSQp3hl5LIQHgYWQPJIuFdNzyDt0IGcehnQxTs"/>
+</div>
+<div class="space-y-2">
+<span class="text-xs font-bold text-tertiary tracking-wider">EDUCAÇÃO CRISTÃ</span>
+<h4 class="font-headline text-lg font-bold text-primary leading-snug group-hover:text-tertiary">Educando para a Eternidade</h4>
+<p class="text-sm text-on-surface-variant line-clamp-2">Princípios bíblicos para a criação de filhos em um mundo em constante mudança.</p>
+</div>
+</div>
+<div class="flex gap-6 group cursor-pointer">
+<div class="w-32 h-32 flex-shrink-0 overflow-hidden rounded-lg">
+<img class="w-full h-full object-cover transition-transform group-hover:scale-110" data-alt="Open bible on a wooden table with soft warm light focus on the pages" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_2181RQTCcyWyDXQegZ6GCv8HkORZ8Y833-SR4VIZziPkncULp1RrMJnsbLfi_JxYwnUc94gUAZzueCvUvGyjDz5Z-iUGDViRNxXvrVF7rBwQeoTIaGPXHPgdwnxwfIcKSabepN0-pvp_Jy4BRN4oyCGRTKi540w1d79bQZr3mo7w9GYpJ5ZCZ5DYCHsuutfbm8dMlypYAmd6g8O5a1-ti-0lRkdCXwc_-WzbEGd7mNDLYqrGm1GcdT0majLqeFxuPzHocTJX21sq"/>
+</div>
+<div class="space-y-2">
+<span class="text-xs font-bold text-tertiary tracking-wider">ESTUDO BÍBLICO</span>
+<h4 class="font-headline text-lg font-bold text-primary leading-snug group-hover:text-tertiary">Entendendo as Profecias de Daniel</h4>
+<p class="text-sm text-on-surface-variant line-clamp-2">Uma análise profunda sobre o papel da profecia em nossos tempos atuais.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-surface">
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="text-center space-y-4 mb-20">
+<span class="text-tertiary font-label text-sm font-bold tracking-[0.2em] uppercase">Mãos à Obra</span>
+<h2 class="font-headline text-4xl md:text-5xl text-primary font-bold">Nossos Ministérios</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto">Existem diversas formas de servir e crescer. Encontre o lugar onde seus talentos podem brilhar.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="relative group">
+<div class="aspect-[4/5] overflow-hidden rounded-xl">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Happy children running and laughing in a sunlit outdoor garden area" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDw6RzqK2Oc2iVeLGdA83wsodOx6-q_Jsqo81QBKaRLIUpU9OvIWYB6fTsbinfklLR5D0u9SB_DUuaw6npi05jLPFfIZR-Lfy5aCjP8S5Jmzhu1YY8DGdEq8-nr7fWwGcpUireuMTlxHZFo9T-irjbTLc5pvnSLwixqcgrEAwvOk72EaPmzG8U-jKMPiq8wasmJi6B2KuEBpURtgn3IOP_LF5PJtKqTj6K7bQd4pb8lYqTBmuTlnXW_fJrzJBSWsMr3xr_aa7T1jXxc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 text-white space-y-3">
+<h3 class="font-headline text-2xl font-bold">Crianças</h3>
+<p class="text-white/80 text-sm">Formando pequenos discípulos através de histórias, música e diversão.</p>
+<button class="text-tertiary-fixed font-bold text-sm flex items-center gap-2 pt-2">
+                                    Saber mais <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<div class="relative group">
+<div class="aspect-[4/5] overflow-hidden rounded-xl">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Group of young adults talking and laughing together around a coffee table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmxKEWPxUUZNDd6NlctQFTi87yCN5_CafmTCILFEItFsnX_yQsuOyXlPaU3P4y_s0YLoYGIPEGoDNSf4UtqpZXS8d2noreXnySK_Cmxjj4InGAR-8dk-FF_FDTlXQNmijnJbCu9SC4-TDhkMcV8mMn0-2wr6Xfp10WWzxlSlMiiQUUF-p-Ubxj0bkhXA0Rn19tJJNUWfX6TqzWYdj9MVO_TS3dWTJaPcxx86H25Km3QEX7vpbAzEYBtBuZ4am-UVz4rTV0Muk3pAPv"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 text-white space-y-3">
+<h3 class="font-headline text-2xl font-bold">Jovens</h3>
+<p class="text-white/80 text-sm">Uma juventude vibrante focada em amizade real e impacto social.</p>
+<button class="text-tertiary-fixed font-bold text-sm flex items-center gap-2 pt-2">
+                                    Saber mais <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<div class="relative group">
+<div class="aspect-[4/5] overflow-hidden rounded-xl">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Hands holding a globe together symbolizing global outreach and community support" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQfVJL-7l6cIgBz5I8GFH1gvAhV5FZCmoA9to2d_gD0-NOhYobAsAyOKmPv1I0rfMNrhg3dEeq-2KBB6RutMGzZ_pZkezjcqcSPVvL-EFRH2DHN8jh9VguylAdQj9bAWLnsAna4Ofysbg_FWLEdQY6USAYvj4ZGyfU7HPpXM_8zS8er4BF17YbHC9mYUw0kS-BXXoblPP50-ZH4ZksfbsoO--mPQ83YIjhkVJClKHC_H79Vcauswq1gh5T1Z-cvVBZUxMHsKTKzWBX"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 text-white space-y-3">
+<h3 class="font-headline text-2xl font-bold">Ação Social</h3>
+<p class="text-white/80 text-sm">Levando auxílio prático e esperança às famílias carentes da nossa região.</p>
+<button class="text-tertiary-fixed font-bold text-sm flex items-center gap-2 pt-2">
+                                    Saber mais <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-slate-50 dark:bg-slate-950 w-full border-t border-slate-200 dark:border-slate-800 fade-in transition-opacity">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 py-20 max-w-screen-2xl mx-auto">
+<div class="space-y-6">
+<div class="text-lg font-bold text-blue-900 dark:text-white font-headline">
+                    Igreja Adventista Central de Ouricuri
+                </div>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">
+                    Nossa missão é compartilhar a mensagem do evangelho eterno e preparar pessoas para o breve retorno de Cristo.
+                </p>
+<div class="flex gap-4">
+<span class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center cursor-pointer hover:bg-tertiary-fixed transition-colors">
+<span class="material-symbols-outlined text-primary text-xl">social_leaderboard</span>
+</span>
+<span class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center cursor-pointer hover:bg-tertiary-fixed transition-colors">
+<span class="material-symbols-outlined text-primary text-xl">camera</span>
+</span>
+</div>
+</div>
+<div class="space-y-6">
+<h4 class="text-blue-900 dark:text-amber-200 font-label text-sm tracking-wide uppercase font-bold">Horários</h4>
+<ul class="space-y-4 text-slate-500 dark:text-slate-400 text-sm font-medium">
+<li>Sábados: 09h00 (Escola Sabatina)</li>
+<li>Sábados: 10h15 (Culto Divino)</li>
+<li>Domingos: 19h30 (Culto de Evangelismo)</li>
+<li>Quartas: 19h30 (Culto de Oração)</li>
+</ul>
+</div>
+<div class="space-y-6">
+<h4 class="text-blue-900 dark:text-amber-200 font-label text-sm tracking-wide uppercase font-bold">Localização</h4>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">
+                    Rua Central, 123<br/>
+                    Centro, Ouricuri - PE<br/>
+                    CEP: 56200-000
+                </p>
+<div class="w-full h-32 rounded-lg bg-slate-200 dark:bg-slate-800 relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale opacity-50" data-alt="Abstract aerial view of map streets with a pin on a specific location" data-location="Ouricuri, Brazil" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKCLIgITkGseONaqDZwd7EP67TxvnOBZxxbVrJxRgQ0y4jNmKar0iH5joiBxY9v9oZvtFNQRQAaOmJ-3rpeZha8xJKEDbysh4HCKS8aQK1s3FBcgA5bB2O7ErLEv7AayrzHwVz08u8FycarhsOKi5spxYjLJGcrA4Uu6Vcp-qHBc4b0S1J2aU1S-2aRvh0kVjlwL1_1ib_iRk4ktjT0PiatdNX49_0XnnAZSRaPu0iEnz8FdBW9gMjF47LEAiYhRnYNcqUg4Od3i3P"/>
+</div>
+</div>
+<div class="space-y-6">
+<h4 class="text-blue-900 dark:text-amber-200 font-label text-sm tracking-wide uppercase font-bold">Links Rápidos</h4>
+<nav class="flex flex-col space-y-3">
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-700 dark:hover:text-amber-400 transition-colors text-sm font-medium" href="#">Privacidade</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-700 dark:hover:text-amber-400 transition-colors text-sm font-medium" href="#">Termos de Uso</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-700 dark:hover:text-amber-400 transition-colors text-sm font-medium" href="#">Localização</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-700 dark:hover:text-amber-400 transition-colors text-sm font-medium" href="#">Horários</a>
+</nav>
+</div>
+</div>
+<div class="border-t border-slate-200 dark:border-slate-800 py-8 px-12 text-center text-slate-400 dark:text-slate-600 text-xs font-label uppercase tracking-widest">
+            © 2024 Igreja Adventista Central de Ouricuri. Todos os direitos reservados.
+        </div>
+</footer>
+</body></html>
